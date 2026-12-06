@@ -1,0 +1,20 @@
+{
+  "name": "rsinstrument",
+  "package": "RsInstrument",
+  "version": "1.0.0",
+  "title": "مكتبة rsinstrument — مكتبة RsInstrument للغة APL للغة APL",
+  "description": "مكتبة RsInstrument للغة APL. كلمات عربية للغة APL تلف حزمة RsInstrument.",
+  "entry": "rsinstrument_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "RsInstrument"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rsinstrument"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rsinstrument"
+}
