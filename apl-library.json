@@ -3,7 +3,7 @@
  "package": "RsInstrument",
  "version": "1.0.0",
  "title": "مكتبة rsinstrument للغة APL",
- "description": "مكتبة RsInstrument للغة APL. كلمات عربية للغة APL تلف حزمة RsInstrument.",
+ "description": "التحكم في أجهزة Rohde & Schwarz بأسماء عربية: الاتصال والقياس.",
  "entry": "rsinstrument_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
